@@ -87,6 +87,7 @@ Each proxy function answers a different *question* for the agent, but all return
 | Model | Paper | Venue |
 |:-:|:-|:-:|
 ||
+| `DashVMC` | [![arXiv](https://img.shields.io/badge/arXiv-2609.40003-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2609.40003)<br>DashVMC: Real-Time Discrete World Model Control in Geometry Dash · [Code](https://github.com/Tariolle/dash-vmc) · [Project](https://tariolle.com/dash-vmc/) · [Tags](https://github.com/Tariolle/dash-vmc/tags)<br><kbd>L2</kbd> BC-initialized policy refined with PPO in frozen world-model rollouts from offline gameplay. | NeurIPS 2026 Workshop (PTA) |
 | `Σ-LeWM` | [![arXiv](https://img.shields.io/badge/arXiv-2611.12732-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2611.12732)<br>Σ-LeWM: Learning World Models via S-Information for Robot Control · [Code](https://github.com/zuxinrui/sigma-lewm) · [Project](https://zuxinrui.github.io/sigma-lewm/) | arXiv 2026 |
 | `A²WM` | [![arXiv](https://img.shields.io/badge/arXiv-2611.15011-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2611.15011)<br>Fast Inference-Time Policy Refinement via Action-Affine World Models | arXiv 2026 |
 | `-` | [![arXiv](https://img.shields.io/badge/arXiv-2611.13592-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2611.13592)<br>Few-Shot Residual Adaptation of Pretrained Latent World Models | arXiv 2026 |
