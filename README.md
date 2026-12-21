@@ -8,6 +8,7 @@ The taxonomy has two orthogonal axes:
 
 - **Six proxy functions** (*what* feedback the proxy returns): **Dynamics**, **Spatial**, **Execution**, **Memory / Experience**, **Skill**, and **Reward / Verification**.
 - **Three empowerment levels** (*how* the proxy improves the agent): <kbd>L1</kbd> inference-time guidance, <kbd>L2</kbd> training-time optimization, and <kbd>L3</kbd> Agent-Proxy co-evolution.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Call for Contributions
 
