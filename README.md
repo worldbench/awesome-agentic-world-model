@@ -258,6 +258,7 @@ Each proxy function answers a different *question* for the agent, but all return
 | `D-JEPA` | [![arXiv](https://img.shields.io/badge/arXiv-2609.24749-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2609.24749)<br>D-JEPA: A Decision-Aligned Latent World Model · [Code](https://github.com/NEBULIS-Lab/D-JEPA) · [Project](https://nebulis-lab.com/D-JEPA/) | arXiv 2026 |
 | `InJePA` | [![arXiv](https://img.shields.io/badge/arXiv-2610.23896-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.23896)<br>InJePA: Intention-First Latent Planning with Coupled JEPA World Models for Visual Navigation · [Code and checkpoint](https://github.com/zhuxun132/InJepa)<br><kbd>L1</kbd> Goal-conditioned latent intentions guide stepwise action inference; predicted consequences feed the next intention and action within each candidate. | arXiv 2026 |
 | `WorldMirror` | [![arXiv](https://img.shields.io/badge/arXiv-2610.31834-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.31834)<br>WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations | arXiv 2026 |
+| `Ψ-0.6` | [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.32177)<br>Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model · [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) · [GitHub](https://github.com/neuroailab/psi-0.6) | arXiv 2026 |
 
 
 ## Execution Proxy
